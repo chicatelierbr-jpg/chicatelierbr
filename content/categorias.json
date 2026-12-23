@@ -1,0 +1,39 @@
+{
+  "categorias": [
+    {
+      "id": "etiquetas",
+      "nome": "Etiquetas escolares",
+      "descricao": "Para lápis, cadernos, livros e pequenos itens."
+    },
+    {
+      "id": "toalhas",
+      "nome": "Toalhas de mão",
+      "descricao": "Com nome, ou nome e desenho."
+    },
+    {
+      "id": "bordado-banho",
+      "nome": "Bordado em toalha de banho",
+      "descricao": "Você traz a toalha, nós bordamos."
+    },
+    {
+      "id": "aventais",
+      "nome": "Aventais",
+      "descricao": "De tecido ou de plástico."
+    },
+    {
+      "id": "bolsas",
+      "nome": "Bolsas organizadoras",
+      "descricao": "Plásticas e de tecido."
+    },
+    {
+      "id": "kit-lirio",
+      "nome": "Kit Lírio",
+      "descricao": "Colcha com elástico, lençol e bolsa."
+    },
+    {
+      "id": "fardas",
+      "nome": "Personalização de fardas",
+      "descricao": "Nome bordado na farda da escola."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "nome": "Etiquetas escolares",
+  "categoria": "etiquetas",
+  "descricao": "Etiquetas com o nome da criança para identificar o material escolar.",
+  "foto": "",
+  "fotoAlt": "",
+  "galeria": [],
+  "tipoPreco": "orcamento",
+  "disponibilidade": "encomenda",
+  "prazo": "",
+  "variacoes": [
+    {
+      "nome": "Para lápis"
+    },
+    {
+      "nome": "Para cadernos"
+    },
+    {
+      "nome": "Para livros"
+    },
+    {
+      "nome": "Pequenas"
+    }
+  ],
+  "campos": [
+    {
+      "rotulo": "Nome da criança",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Escola",
+      "tipo": "texto",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Turma",
+      "tipo": "texto",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Informações adicionais",
+      "tipo": "longo",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    }
+  ],
+  "composicao": [],
+  "aviso": "",
+  "informacoes": "",
+  "destaque": true,
+  "exemplo": true,
+  "ordem": 1
+}

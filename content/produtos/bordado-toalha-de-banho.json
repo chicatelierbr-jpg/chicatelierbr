@@ -1,0 +1,45 @@
+{
+  "nome": "Bordado em toalha de banho",
+  "categoria": "bordado-banho",
+  "descricao": "Bordado de nome na sua toalha de banho.",
+  "foto": "",
+  "fotoAlt": "",
+  "galeria": [],
+  "tipoPreco": "orcamento",
+  "disponibilidade": "encomenda",
+  "prazo": "",
+  "variacoes": [],
+  "campos": [
+    {
+      "rotulo": "Nome",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Tipo de bordado",
+      "tipo": "escolha",
+      "obrigatorio": true,
+      "escolhas": [
+        "Letra cursiva",
+        "Letra de forma",
+        "A combinar pelo WhatsApp"
+      ],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Observações",
+      "tipo": "longo",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    }
+  ],
+  "composicao": [],
+  "aviso": "A toalha é fornecida pelo cliente.",
+  "informacoes": "",
+  "destaque": false,
+  "exemplo": true,
+  "ordem": 3
+}

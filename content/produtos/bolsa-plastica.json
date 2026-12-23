@@ -1,0 +1,34 @@
+{
+  "nome": "Bolsa plástica organizadora",
+  "categoria": "bolsas",
+  "descricao": "Bolsa plástica para organizar os itens da rotina.",
+  "foto": "",
+  "fotoAlt": "",
+  "galeria": [],
+  "tipoPreco": "orcamento",
+  "disponibilidade": "encomenda",
+  "prazo": "",
+  "variacoes": [],
+  "campos": [
+    {
+      "rotulo": "Nome para identificação",
+      "tipo": "texto",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Observações",
+      "tipo": "longo",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    }
+  ],
+  "composicao": [],
+  "aviso": "",
+  "informacoes": "",
+  "destaque": false,
+  "exemplo": true,
+  "ordem": 6
+}

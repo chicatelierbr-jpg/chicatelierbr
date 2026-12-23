@@ -1,0 +1,54 @@
+{
+  "nome": "Toalha de mão personalizada",
+  "categoria": "toalhas",
+  "descricao": "Toalha de mão com bordado, no nome ou no nome com desenho.",
+  "foto": "",
+  "fotoAlt": "",
+  "galeria": [],
+  "tipoPreco": "fixo",
+  "disponibilidade": "encomenda",
+  "prazo": "",
+  "variacoes": [
+    {
+      "nome": "Somente nome"
+    },
+    {
+      "nome": "Nome e desenho"
+    }
+  ],
+  "campos": [
+    {
+      "rotulo": "Nome a bordar",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Desenho",
+      "tipo": "escolha",
+      "obrigatorio": true,
+      "escolhas": [
+        "Coração",
+        "Estrela",
+        "Flor",
+        "A combinar pelo WhatsApp"
+      ],
+      "somenteNaVariacao": "Nome e desenho"
+    },
+    {
+      "rotulo": "Observações",
+      "tipo": "longo",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    }
+  ],
+  "composicao": [],
+  "aviso": "",
+  "informacoes": "",
+  "destaque": true,
+  "exemplo": true,
+  "ordem": 2,
+  "preco": 10
+}

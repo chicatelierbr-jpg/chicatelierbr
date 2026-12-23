@@ -1,0 +1,38 @@
+{
+  "nome": "Kit Lírio",
+  "categoria": "kit-lirio",
+  "descricao": "Conjunto para o descanso, com peças que combinam entre si.",
+  "foto": "",
+  "fotoAlt": "",
+  "galeria": [],
+  "tipoPreco": "orcamento",
+  "disponibilidade": "encomenda",
+  "prazo": "",
+  "variacoes": [],
+  "campos": [
+    {
+      "rotulo": "Nome para personalização",
+      "tipo": "texto",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Observações do pedido",
+      "tipo": "longo",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    }
+  ],
+  "composicao": [
+    "Colcha com elástico",
+    "Lençol",
+    "Bolsa organizadora"
+  ],
+  "aviso": "",
+  "informacoes": "Cores, tecidos e personalização são combinados pelo WhatsApp.",
+  "destaque": true,
+  "exemplo": true,
+  "ordem": 8
+}

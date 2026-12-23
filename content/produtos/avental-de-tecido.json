@@ -1,0 +1,35 @@
+{
+  "nome": "Avental de tecido",
+  "categoria": "aventais",
+  "descricao": "Avental de tecido para as atividades dos pequenos.",
+  "foto": "",
+  "fotoAlt": "",
+  "galeria": [],
+  "tipoPreco": "a_partir",
+  "disponibilidade": "encomenda",
+  "prazo": "",
+  "variacoes": [],
+  "campos": [
+    {
+      "rotulo": "Nome a personalizar",
+      "tipo": "texto",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Observações",
+      "tipo": "longo",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    }
+  ],
+  "composicao": [],
+  "aviso": "",
+  "informacoes": "",
+  "destaque": true,
+  "exemplo": true,
+  "ordem": 4,
+  "preco": 10
+}

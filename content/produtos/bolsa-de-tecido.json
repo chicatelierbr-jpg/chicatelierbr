@@ -1,0 +1,34 @@
+{
+  "nome": "Bolsa de tecido organizadora",
+  "categoria": "bolsas",
+  "descricao": "Bolsa de tecido para guardar e organizar.",
+  "foto": "",
+  "fotoAlt": "",
+  "galeria": [],
+  "tipoPreco": "orcamento",
+  "disponibilidade": "encomenda",
+  "prazo": "",
+  "variacoes": [],
+  "campos": [
+    {
+      "rotulo": "Nome para identificação",
+      "tipo": "texto",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Observações",
+      "tipo": "longo",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    }
+  ],
+  "composicao": [],
+  "aviso": "",
+  "informacoes": "",
+  "destaque": false,
+  "exemplo": true,
+  "ordem": 7
+}

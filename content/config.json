@@ -1,0 +1,68 @@
+{
+  "logo": "/imagens/marca/logo.png",
+  "imagemPrincipal": "",
+  "imagemPrincipalAlt": "",
+  "frase": "Personalize os itens dos seus pequenos na volta às aulas 2027.",
+  "whatsapp": "5598982425300",
+  "catalogoWhatsapp": "https://wa.me/c/559882425300",
+  "avisoPagamento": "Os detalhes de pagamento, prazo e entrega serão confirmados diretamente pelo WhatsApp após a análise do pedido.",
+  "passos": [
+    {
+      "titulo": "Escolha o produto",
+      "texto": "Navegue pelas categorias e abra o produto desejado."
+    },
+    {
+      "titulo": "Personalize",
+      "texto": "Indique nome, desenho ou tipo, a quantidade e suas observações. Depois, adicione ao carrinho."
+    },
+    {
+      "titulo": "Finalize no WhatsApp",
+      "texto": "Revise o pedido e envie. Confirmaremos valores, prazo, pagamento e entrega."
+    }
+  ],
+  "politica": [
+    {
+      "titulo": "Confirmação do pedido",
+      "texto": "O envio pelo site é uma solicitação. O pedido só é confirmado após a nossa resposta pelo WhatsApp."
+    },
+    {
+      "titulo": "Confira a personalização",
+      "texto": "Revise com atenção nomes, acentos, turma e desenho escolhido antes de confirmar. A peça é feita exatamente como for aprovada."
+    },
+    {
+      "titulo": "Alterações e cancelamento",
+      "texto": "Antes de produzir, confirmamos a personalização com você pelo WhatsApp. Depois da sua aprovação e do início da produção, não é possível alterar."
+    },
+    {
+      "titulo": "Pagamento, prazo e entrega",
+      "texto": "São combinados diretamente pelo WhatsApp após a análise do pedido."
+    },
+    {
+      "titulo": "Peças fornecidas pelo cliente",
+      "texto": "Toalhas de banho e fardas devem ser entregues limpas e em bom estado para o bordado."
+    },
+    {
+      "titulo": "Trocas",
+      "texto": "Cada peça é produzida exclusivamente com o que o cliente escolher. Por isso, não há troca por arrependimento ou por não gostar da personalização aprovada. A troca é feita somente em caso de defeito de produção ou de erro nosso em relação ao que foi aprovado. Ficam assegurados os direitos previstos em lei."
+    }
+  ],
+  "chamada": "Volta às aulas",
+  "titulo": "Pequenos detalhes, grandes vantagens",
+  "pagamentos": [
+    {
+      "nome": "Pix",
+      "acrescimo": 0
+    },
+    {
+      "nome": "Cartão de débito",
+      "aConfirmar": true
+    },
+    {
+      "nome": "Cartão de crédito (até 2x)",
+      "aConfirmar": true
+    }
+  ],
+  "notaPagamento": "A taxa do cartão de débito e de crédito é confirmada ao finalizar o pedido pelo WhatsApp, antes do pagamento. Crédito em no máximo 2x.",
+  "chavePix": "chicatelier.br@gmail.com",
+  "bancoPix": "Mercado Pago"
+}

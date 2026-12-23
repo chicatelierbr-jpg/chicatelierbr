@@ -1,0 +1,34 @@
+{
+  "nome": "Bordado de nome em farda",
+  "categoria": "fardas",
+  "descricao": "Nome bordado na farda, conforme as especificações.",
+  "foto": "",
+  "fotoAlt": "",
+  "galeria": [],
+  "tipoPreco": "orcamento",
+  "disponibilidade": "encomenda",
+  "prazo": "",
+  "variacoes": [],
+  "campos": [
+    {
+      "rotulo": "Nome",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    },
+    {
+      "rotulo": "Observações",
+      "tipo": "longo",
+      "obrigatorio": false,
+      "escolhas": [],
+      "somenteNaVariacao": ""
+    }
+  ],
+  "composicao": [],
+  "aviso": "A farda é fornecida pelo cliente. Informe no campo Quantidade o número de peças.",
+  "informacoes": "",
+  "destaque": false,
+  "exemplo": true,
+  "ordem": 9
+}
