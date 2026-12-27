@@ -1,83 +1,72 @@
-# Chicatelier — catálogo virtual com pedidos pelo WhatsApp
+# CHICATELIER — passo a passo
 
-React + Vite. Sem banco de dados e sem pagamento no site. Painel de cadastro em `/admin`.
+Catálogo com carrinho e pedido pelo WhatsApp. Produtos e fotos ficam no Supabase; o site fica na Netlify.
+O site não cobra nem calcula frete.
 
-## Parte 1 — Colocar no ar com painel (faça uma vez, de preferência num computador)
+Faça pelo computador e **desligue a tradução automática do navegador**, para os nomes dos botões
+ficarem iguais aos daqui. Siga na ordem.
 
-1. Crie uma conta gratuita em https://github.com.
-2. Clique em **New repository**, nome `chicatelier`, e crie.
-3. Extraia o zip do projeto. No repositório, use **uploading an existing file** e arraste TODO O CONTEÚDO
-   da pasta `chicatelier` (não a pasta em si). Confirme em **Commit changes**.
-   Confira se `netlify.toml` e `package.json` aparecem na primeira tela do repositório.
-4. Em https://app.netlify.com: **Add new project → Import an existing project → GitHub** e escolha `chicatelier`.
-   Não mude nada (o arquivo `netlify.toml` já configura) e clique em **Deploy**.
-5. Se quiser, troque o nome em **Domain management** (ex.: `chicatelier.netlify.app`).
+## Parte 1 — Criar o banco de dados (Supabase)
 
-## Parte 2 — Entrar no painel
+1. Entre em https://supabase.com, crie a conta e clique em **New project**. Nome: `chicatelier`.
+   Crie uma senha do banco e guarde. Região: **South America (São Paulo)**. Plano **Free**.
+2. No menu lateral, abra **SQL Editor**. Abra o arquivo `supabase/instalar.sql` no Bloco de Notas,
+   copie TUDO, cole e clique em **Run**. Deve aparecer "Success".
+3. **Authentication → Users → Add user → Create new user**. E-mail `chicatelier.br@gmail.com`,
+   crie a senha do painel (diferente da senha do banco) e marque **Auto Confirm User**.
+4. **Authentication → Sign In / Providers**: desligue **Allow new users to sign up** e salve.
+5. Volte ao **SQL Editor**, cole o conteúdo de `supabase/liberar-administradora.sql` e clique em **Run**.
+   O resultado precisa mostrar **1**.
+6. Copie dois dados (botão **Connect** ou **Project Settings → API Keys**):
+   - **Project URL** (termina em `.supabase.co`)
+   - **Publishable key** (começa com `sb_publishable_`)
 
-1. No GitHub: foto do perfil → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
-2. Em *Repository access* escolha **Only select repositories → chicatelier**.
-   Em *Permissions* adicione **Contents: Read and write**. Gere e copie o código.
-3. Abra `https://SEU-SITE.netlify.app/admin/`, clique em **Entrar Usando Token de Acesso** e cole o código.
+   NUNCA use nem envie a ninguém a chave **secret** / **service_role**.
 
-O código é a sua senha: não envie a ninguém e não use o painel em computador de terceiros.
-Quando ele vencer, gere outro. Os dados (textos e fotos) ficam guardados no seu repositório do GitHub.
-Se o repositório for público, qualquer pessoa pode ler os arquivos (mas não alterar); pode criá-lo como privado.
+## Parte 2 — Ligar a Netlify ao banco
 
-## Parte 3 — Logo
+No seu projeto na Netlify: **Project configuration → Environment variables → Add a variable**. Crie duas:
 
-**Configurações do site → Marca, textos e WhatsApp → Logo**. Envie o arquivo original (de preferência PNG com
-fundo transparente). O site ajusta a altura e mantém a proporção. No mesmo lugar ficam a imagem principal,
-a frase, o número do WhatsApp e o aviso de pagamento.
-
-Formas de pagamento e acréscimos (%) também ficam ali: confira as taxas no app do Mercado Pago.
-
-Atenção: o painel converte e reduz imagens grandes (até 1600 px, formato WebP), sem cortar.
-
-## Parte 4 — Cadastrar produtos, preços e fotos
-
-**Produtos → New / Novo**, ou abra um exemplo e edite.
-
-| Campo | Como preencher |
+| Nome (exatamente assim) | Valor |
 |---|---|
-| Tipo de preço | Fixo, A partir de ou Sob orçamento |
-| Preço | Ponto para centavos (`25.50`). Vazio = aparece "Sob orçamento" |
-| Variações | Ex.: "Para lápis", "Para cadernos"; cada uma pode ter preço próprio |
-| Opções de personalização | O que o cliente preenche. "Lista de escolhas" serve para os desenhos |
-| Fotografia principal / adicionais | Envie suas fotos e escreva uma descrição curta de cada uma |
-| Disponibilidade | "Temporariamente indisponível" bloqueia a compra |
-| É um produto de EXEMPLO? | **Desligue** nos produtos reais |
+| `VITE_SUPABASE_URL` | a Project URL |
+| `VITE_SUPABASE_ANON_KEY` | a Publishable key |
 
-Para **substituir** uma foto, clique nela no campo e escolha outra. As fotos ficam em
-`public/imagens/produtos/<produto>/`. Para **remover** um produto, apague-o no painel.
+## Parte 3 — Enviar os arquivos novos ao GitHub
 
-Categorias: **Configurações do site → Categorias**.
+1. Extraia o zip (botão direito → **Extrair tudo**).
+2. No GitHub, abra o repositório `chicatelierbr` → **Add file → Upload files**.
+3. Abra a pasta `chicatelier` extraída, selecione tudo (**Ctrl+A**) e **arraste** para o GitHub.
+   Clique em **Commit changes**.
+4. Apague a pasta do painel antigo: abra `public` → `admin` → botão **...** → **Delete directory** →
+   **Commit changes**. (Só a `admin` que está DENTRO de `public`. A `admin` da primeira tela é a nova.)
+5. A Netlify publica sozinha. Espere aparecer **Published**. Se você fez a Parte 2 depois do envio,
+   use **Deploys → Trigger deploy → Deploy project**.
 
-## Parte 5 — Publicar as mudanças (economize créditos)
+## Parte 4 — Usar o painel
 
-No plano gratuito da Netlify cada publicação gasta 15 dos 300 créditos mensais (cerca de 20 por mês, menos
-com as visitas). Por isso o painel **salva sem publicar**. Cadastre tudo o que quiser e depois, na Netlify,
-abra **Deploys → Trigger deploy → Deploy site**. Em um ou dois minutos o site atualiza.
+Abra `seu-site.netlify.app/admin` e entre com o e-mail e a senha da Parte 1.
 
-Excluir um produto publica na hora. Acompanhe os créditos no painel da Netlify: se acabarem, o site pausa.
+- **Produtos:** criar, editar, preço, modelos, tamanhos, fotos, pronta-entrega ou sob encomenda,
+  marcar ou desmarcar "no site".
+- **Serviços:** bordados, ajustes e reparos.
+- **Categorias** e **Site:** textos, logo, imagem principal, políticas e pagamentos.
+- **Backup:** baixar e restaurar.
 
-## Alternativa rápida, só para ver o site no ar (sem painel)
+O que você salvar aparece no site sem publicar de novo (atualize a página).
 
-Arraste a pasta extraída de `chicatelier-so-para-ver.zip` em https://app.netlify.com/drop.
-O painel **não funciona** nessa forma, e o que estiver nessa pasta não muda sozinho.
+### Primeiro teste (faça antes de divulgar)
 
-## Para quem programa
+1. Coloque uma foto e um preço em um produto e salve.
+2. Abra o site no celular e confira se apareceram.
+3. Coloque no carrinho e envie o pedido para conferir a mensagem no WhatsApp.
+4. Desmarque "no site" e confira se o produto sumiu.
 
-Requer Node 22.12+.
+## Cuidados
 
-    npm install
-    npm run dev      # http://localhost:5173
-    npm test         # preços, validação e mensagem
-    npm run build    # gera dist/
-
-    content/            produtos (1 arquivo por produto), categorias, configurações
-    public/imagens/     logo e fotos
-    src/componentes/    Foto, Galeria, CartaoProduto
-    src/paginas/        Inicio, Catalogo, Produto, Carrinho
-    src/lib/pedido.js   preços, totais e mensagem do WhatsApp
-    scripts/gerar-admin.js  campos do painel
+- **Plano gratuito do Supabase:** o projeto é pausado após 1 semana sem uso. O site tem uma tarefa
+  diária para evitar, mas sem garantia. Se o catálogo não carregar, entre no Supabase e reative.
+- **Espaço:** 1 GB para fotos. O painel reduz cada foto antes de enviar.
+- **Backup:** baixe pelo painel uma vez por mês e depois de mudanças grandes. Ele guarda os textos e
+  cadastros, **não os arquivos das fotos**: guarde as originais no computador.
+- **Senha esquecida:** no Supabase, em **Authentication → Users**.

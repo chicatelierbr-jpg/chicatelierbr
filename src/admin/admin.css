@@ -1,0 +1,18 @@
+.topo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem; }
+.topo h1 { font-size: 2rem; }
+.filtros button { border: 1px solid var(--areia); background: #fff; color: inherit; font: inherit; border-radius: 2rem; padding: .3rem .9rem; cursor: pointer; white-space: nowrap; }
+.filtros button[aria-pressed='true'] { background: var(--marrom); color: #fff; }
+fieldset { border: 1px solid var(--areia); display: grid; gap: .7rem; min-width: 0; margin: 0; }
+.linha { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: .5rem; align-items: center; }
+.marcar { display: flex; align-items: center; gap: .4rem; }
+.marcar input { width: auto; }
+.foto-admin { display: flex; gap: .7rem; }
+.foto-admin img { width: 90px; height: 90px; object-fit: contain; background: #fff; }
+.foto-admin > div { flex: 1; display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+label.link { display: inline; }
+.lista-admin { list-style: none; padding: 0; }
+.lista-admin li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: .3rem .8rem; align-items: center; padding: .6rem 0; border-bottom: 1px solid var(--areia); }
+.lista-admin img, .lista-admin .sem { width: 56px; height: 56px; object-fit: contain; grid-row: span 2; font-size: .7rem; display: grid; place-items: center; background: var(--champagne); }
+.lista-admin .nome { text-align: left; grid-column: span 2; }
+.lista-admin select { width: auto; padding: .3rem; }
+.previa { max-height: 90px; max-width: 100%; justify-self: start; }

@@ -1,9 +1,6 @@
-import { config } from '../lib/dados.js';
+import { useLoja } from '../lib/contexto.js';
 
 export default function Passos() {
-  return (
-    <ol className="passos">
-      {(config.passos || []).map((p) => <li key={p.titulo}><h3>{p.titulo}</h3><p>{p.texto}</p></li>)}
-    </ol>
-  );
+  const { config } = useLoja();
+  return <ol className="passos">{config.passos.map((p) => <li key={p.titulo}><h3>{p.titulo}</h3><p>{p.texto}</p></li>)}</ol>;
 }

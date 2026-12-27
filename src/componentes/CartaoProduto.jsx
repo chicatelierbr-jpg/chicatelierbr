@@ -5,13 +5,10 @@ import { disponibilidades } from '../lib/dados.js';
 export default function CartaoProduto({ produto }) {
   return (
     <a className="cartao" href={`#/produto/${produto.slug}`}>
-      <Foto src={produto.foto} alt={produto.fotoAlt || produto.nome} />
-      <span className="selos">
-        {produto.exemplo && <em className="selo exemplo">Exemplo</em>}
-        <em className="selo">{disponibilidades[produto.disponibilidade]}</em>
-      </span>
+      <Foto src={produto.imagens?.[0]?.caminho} alt={produto.imagens?.[0]?.alt || produto.nome} />
       <h3>{produto.nome}</h3>
-      <p className="preco">{textoPreco(produto)}{produto.exemplo && produto.tipoPreco !== 'orcamento' && <small> (preço de exemplo)</small>}</p>
+      <p className="preco">{textoPreco(produto)}</p>
+      <span className="selos"><em className="selo">{disponibilidades[produto.disponibilidade]}</em></span>
     </a>
   );
 }
